@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="DELETE">
+        <active>true</active>
+        <answer>問い合わせ申請0007Variables</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>問い合わせ申請0007Variables</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">ad9d442bdb232110366e044cd396197d</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 01:27:01</sys_created_on>
+        <sys_id>ec97cf1147b662108a4393c4116d431d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>問い合わせ申請0007Variables</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_update_name>sys_wizard_answer_ec97cf1147b662108a4393c4116d431d</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 01:27:01</sys_updated_on>
+        <table/>
+        <target_url>x_thl_app_0007_tr_variables_demo0007.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0007">931fa16f47e662508a4393c4116d438f</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sys_wizard_answer_ec97cf1147b662108a4393c4116d431d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer"><sys_wizard_answer action="INSERT_OR_UPDATE"><active>true</active><answer>問い合わせ申請0007Variables</answer><button_label/><dependent_value/><element/><name>問い合わせ申請0007Variables</name><next_question/><order>100</order><payload_name/><question display_value="Task" name="Task">ad9d442bdb232110366e044cd396197d</question><roles/><script/><sys_class_name>sys_wizard_answer</sys_class_name><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-07-17 01:27:01</sys_created_on><sys_id>ec97cf1147b662108a4393c4116d431d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>問い合わせ申請0007Variables</sys_name><sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package><sys_policy/><sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope><sys_update_name>sys_wizard_answer_ec97cf1147b662108a4393c4116d431d</sys_update_name><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 01:27:01</sys_updated_on><table/><target_url>x_thl_app_0007_tr_variables_demo0007.do</target_url><type>1</type></sys_wizard_answer></record_update>]]></payload>
+        <payload_hash>-334934453</payload_hash>
+        <record_name>問い合わせ申請0007Variables</record_name>
+        <reverted_from/>
+        <source>de2754212b1222105262fd69fe91bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-06-22 10:43:20</sys_created_on>
+        <sys_id>28180b5147b662108a4393c4116d43f0</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>197973c49400000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Answer</type>
+        <update_guid>e4180b516db66210082df88cce502cf0</update_guid>
+        <update_guid_history>e4180b516db66210082df88cce502cf0:-334934453</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 01:29:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_wizard_answer">sys_wizard_answer</sys_db_object>
+        <sys_id>c9c97b064e1b46d8b9b2d15d80cee924</sys_id>
+        <sys_metadata>ec97cf1147b662108a4393c4116d431d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>問い合わせ申請0007Variables</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_parent display_value="Task">ad9d442bdb232110366e044cd396197d</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_scope_delete display_value="">28cce36d745c438c88e4e57734f54501</sys_scope_delete>
+        <sys_update_name>sys_wizard_answer_ec97cf1147b662108a4393c4116d431d</sys_update_name>
+        <sys_update_version display_value="sys_wizard_answer_ec97cf1147b662108a4393c4116d431d">28180b5147b662108a4393c4116d43f0</sys_update_version>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 01:29:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

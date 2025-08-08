@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="applicant_company_2" label="申請会社2" language="en" table="x_thl_app_0007_seal_registration_variable_mock0007">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>applicant_company_2</element>
+            <help/>
+            <hint/>
+            <label>申請会社2</label>
+            <language>en</language>
+            <name>x_thl_app_0007_seal_registration_variable_mock0007</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:13:20</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>申請会社2</sys_name>
+            <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+            <sys_update_name>sys_documentation_x_thl_app_0007_seal_registration_variable_mock0007_applicant_company_2_en</sys_update_name>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:13:30</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

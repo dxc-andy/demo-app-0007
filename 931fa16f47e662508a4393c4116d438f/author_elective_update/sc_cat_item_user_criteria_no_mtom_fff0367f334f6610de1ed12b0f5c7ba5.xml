@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom">
+    <sc_cat_item_user_criteria_no_mtom action="DELETE">
+        <sc_cat_item display_value="">7ff0367f334f6610de1ed12b0f5c7ba4</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 04:28:52</sys_created_on>
+        <sys_id>fff0367f334f6610de1ed12b0f5c7ba5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>印鑑証明申請フォーム.SNC External</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_fff0367f334f6610de1ed12b0f5c7ba5</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 04:28:52</sys_updated_on>
+        <user_criteria display_value="SNC External">66c1b50e730333009508738234f6a7c9</user_criteria>
+    </sc_cat_item_user_criteria_no_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0007">931fa16f47e662508a4393c4116d438f</application>
+        <file_path/>
+        <instance_id>63cdb99033326e147c42c7bb9d5c7bc9</instance_id>
+        <instance_name>persoldev5</instance_name>
+        <name>sc_cat_item_user_criteria_no_mtom_fff0367f334f6610de1ed12b0f5c7ba5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom"><sc_cat_item_user_criteria_no_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="">7ff0367f334f6610de1ed12b0f5c7ba4</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-08-06 04:28:52</sys_created_on><sys_id>fff0367f334f6610de1ed12b0f5c7ba5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>印鑑証明申請フォーム.SNC External</sys_name><sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package><sys_policy/><sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope><sys_update_name>sc_cat_item_user_criteria_no_mtom_fff0367f334f6610de1ed12b0f5c7ba5</sys_update_name><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-08-06 04:28:52</sys_updated_on><user_criteria display_value="SNC External">66c1b50e730333009508738234f6a7c9</user_criteria></sc_cat_item_user_criteria_no_mtom></record_update>]]></payload>
+        <payload_hash>-582008830</payload_hash>
+        <record_name>印鑑証明申請フォーム.SNC External</record_name>
+        <reverted_from/>
+        <source>de2754212b1222105262fd69fe91bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-06-22 10:43:20</sys_created_on>
+        <sys_id>c4d343fb338f6610de1ed12b0f5c7b9e</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>197973c49400000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Catalog Item Not Available for</type>
+        <update_guid>84d343fb168f6610d57105dea955129e</update_guid>
+        <update_guid_history>84d343fb168f6610d57105dea955129e:-582008830</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="印鑑証明申請フォーム.SNC External">4cd343fb338f6610de1ed12b0f5c7b9e</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 05:51:05</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_no_mtom">sc_cat_item_user_criteria_no_mtom</sys_db_object>
+        <sys_id>02256d66fbae4565804032c1fc5de901</sys_id>
+        <sys_metadata>fff0367f334f6610de1ed12b0f5c7ba5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>印鑑証明申請フォーム.SNC External</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_scope_delete display_value="">28cce36d745c438c88e4e57734f54501</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_fff0367f334f6610de1ed12b0f5c7ba5</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_no_mtom_fff0367f334f6610de1ed12b0f5c7ba5">c4d343fb338f6610de1ed12b0f5c7b9e</sys_update_version>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 05:51:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

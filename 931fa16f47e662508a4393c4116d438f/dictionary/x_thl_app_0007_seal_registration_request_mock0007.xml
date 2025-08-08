@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b5803e3f334f6610de1ed12b0f5c7b14" extends="x_thl_app_0007_demo_request" label="Seal Registration Request Mock0007" max_length="40" name="x_thl_app_0007_seal_registration_request_mock0007" type="collection"/>
+</database>

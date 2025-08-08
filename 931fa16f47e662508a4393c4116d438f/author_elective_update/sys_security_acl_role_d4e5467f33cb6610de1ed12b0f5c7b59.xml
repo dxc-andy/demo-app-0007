@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 01:20:29</sys_created_on>
+        <sys_id>d4e5467f33cb6610de1ed12b0f5c7b59</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0007_seal_variable_mock0007.x_thl_app_0007.admin</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_security_acl display_value="x_thl_app_0007_seal_variable_mock0007">dce5467f33cb6610de1ed12b0f5c7b54</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_d4e5467f33cb6610de1ed12b0f5c7b59</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 01:20:29</sys_updated_on>
+        <sys_user_role display_value="x_thl_app_0007.admin" name="x_thl_app_0007.admin">af1fa16f47e662508a4393c4116d4394</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0007">931fa16f47e662508a4393c4116d438f</application>
+        <file_path/>
+        <instance_id>63cdb99033326e147c42c7bb9d5c7bc9</instance_id>
+        <instance_name>persoldev5</instance_name>
+        <name>sys_security_acl_role_d4e5467f33cb6610de1ed12b0f5c7b59</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-08-06 01:20:29</sys_created_on><sys_id>d4e5467f33cb6610de1ed12b0f5c7b59</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_thl_app_0007_seal_variable_mock0007.x_thl_app_0007.admin</sys_name><sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package><sys_policy/><sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope><sys_security_acl display_value="x_thl_app_0007_seal_variable_mock0007">dce5467f33cb6610de1ed12b0f5c7b54</sys_security_acl><sys_update_name>sys_security_acl_role_d4e5467f33cb6610de1ed12b0f5c7b59</sys_update_name><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-08-06 01:20:29</sys_updated_on><sys_user_role display_value="x_thl_app_0007.admin" name="x_thl_app_0007.admin">af1fa16f47e662508a4393c4116d4394</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1519715791</payload_hash>
+        <record_name>x_thl_app_0007_seal_variable_mock0007.x_thl_app_0007.admin</record_name>
+        <reverted_from/>
+        <source>1f1fa16f47e662508a4393c4116d4390</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 01:20:29</sys_created_on>
+        <sys_id>94e5867f33cb6610de1ed12b0f5c7b23</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1987cf72b270000001</sys_recorded_at>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 01:20:29</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>10e5867fc7cb66101984266a1e804123</update_guid>
+        <update_guid_history>10e5867fc7cb66101984266a1e804123:-1519715791</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_thl_app_0007_seal_variable_mock0007.x_thl_app_0007.admin">56b0727f334f6610de1ed12b0f5c7ba4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 04:27:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>2a7abf93e176401a947c1f44d1cc7161</sys_id>
+        <sys_metadata>d4e5467f33cb6610de1ed12b0f5c7b59</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0007_seal_variable_mock0007.x_thl_app_0007.admin</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_parent display_value="">dce5467f33cb6610de1ed12b0f5c7b54</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_scope_delete display_value="">28cce36d745c438c88e4e57734f54501</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_d4e5467f33cb6610de1ed12b0f5c7b59</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_d4e5467f33cb6610de1ed12b0f5c7b59">94e5867f33cb6610de1ed12b0f5c7b23</sys_update_version>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 04:27:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

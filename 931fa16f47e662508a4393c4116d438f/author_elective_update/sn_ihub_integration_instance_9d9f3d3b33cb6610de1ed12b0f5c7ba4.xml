@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ihub_integration_instance">
+    <sn_ihub_integration_instance action="DELETE">
+        <description>印鑑証明申請</description>
+        <integration_table>sys_data_source</integration_table>
+        <integration_type>data_import</integration_type>
+        <internal_name/>
+        <name>Seal registration certificate Application</name>
+        <record_id>5d9f3d3b33cb6610de1ed12b0f5c7ba5</record_id>
+        <sys_class_name>sn_ihub_integration_instance</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 00:52:59</sys_created_on>
+        <sys_id>9d9f3d3b33cb6610de1ed12b0f5c7ba4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Seal registration certificate Application</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_update_name>sn_ihub_integration_instance_9d9f3d3b33cb6610de1ed12b0f5c7ba4</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 00:53:00</sys_updated_on>
+    </sn_ihub_integration_instance>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0007">931fa16f47e662508a4393c4116d438f</application>
+        <file_path/>
+        <instance_id>63cdb99033326e147c42c7bb9d5c7bc9</instance_id>
+        <instance_name>persoldev5</instance_name>
+        <name>sn_ihub_integration_instance_9d9f3d3b33cb6610de1ed12b0f5c7ba4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ihub_integration_instance"><sn_ihub_integration_instance action="INSERT_OR_UPDATE"><description>印鑑証明申請</description><integration_table>sys_data_source</integration_table><integration_type>data_import</integration_type><internal_name/><name>Seal registration certificate Application</name><record_id>5d9f3d3b33cb6610de1ed12b0f5c7ba5</record_id><sys_class_name>sn_ihub_integration_instance</sys_class_name><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-08-06 00:52:59</sys_created_on><sys_id>9d9f3d3b33cb6610de1ed12b0f5c7ba4</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Seal registration certificate Application</sys_name><sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package><sys_policy/><sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope><sys_update_name>sn_ihub_integration_instance_9d9f3d3b33cb6610de1ed12b0f5c7ba4</sys_update_name><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-08-06 00:53:00</sys_updated_on></sn_ihub_integration_instance></record_update>]]></payload>
+        <payload_hash>696865334</payload_hash>
+        <record_name>Seal registration certificate Application</record_name>
+        <reverted_from/>
+        <source>1f1fa16f47e662508a4393c4116d4390</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 00:53:00</sys_created_on>
+        <sys_id>a59f3d3b33cb6610de1ed12b0f5c7bc6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1987cddfe5d0000001</sys_recorded_at>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 00:53:00</sys_updated_on>
+        <type>Data import</type>
+        <update_guid>699f3d3bcacb6610d35162086aeecbc5</update_guid>
+        <update_guid_history>699f3d3bcacb6610d35162086aeecbc5:696865334</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Seal registration certificate Application">d9bfb93b33cb6610de1ed12b0f5c7bf3</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 00:53:32</sys_created_on>
+        <sys_db_object display_value="" name="sn_ihub_integration_instance">sn_ihub_integration_instance</sys_db_object>
+        <sys_id>7119ad3abc1b4400be5a33f7b07c1501</sys_id>
+        <sys_metadata>9d9f3d3b33cb6610de1ed12b0f5c7ba4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Seal registration certificate Application</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_scope_delete display_value="">28cce36d745c438c88e4e57734f54501</sys_scope_delete>
+        <sys_update_name>sn_ihub_integration_instance_9d9f3d3b33cb6610de1ed12b0f5c7ba4</sys_update_name>
+        <sys_update_version display_value="sn_ihub_integration_instance_9d9f3d3b33cb6610de1ed12b0f5c7ba4">a59f3d3b33cb6610de1ed12b0f5c7bc6</sys_update_version>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 00:53:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

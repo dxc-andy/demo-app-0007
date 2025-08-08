@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="9680363f334f6610de1ed12b0f5c7bae" sys_domain="global" table="x_thl_app_0007_seal_registration_request_mock0007" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:26:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>12803e3f334f6610de1ed12b0f5c7bee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_thl_app_0007_seal_registration_request_mock0007" name="x_thl_app_0007_seal_registration_request_mock0007" sys_domain="global" view="Default view">9680363f334f6610de1ed12b0f5c7bae</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_thl_app_0007_seal_registration_request_mock0007" sys_domain="global" view="Default view">de80363f334f6610de1ed12b0f5c7bb4</sys_ui_section>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:26:52</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:26:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d680363f334f6610de1ed12b0f5c7bb2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_thl_app_0007_seal_registration_request_mock0007" name="x_thl_app_0007_seal_registration_request_mock0007" sys_domain="global" view="Default view">9680363f334f6610de1ed12b0f5c7bae</sys_ui_form>
+            <sys_ui_section caption="申請内容" display_value="申請内容" name="x_thl_app_0007_seal_registration_request_mock0007" sys_domain="global" view="Default view">de80363f334f6610de1ed12b0f5c7baf</sys_ui_section>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:26:51</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:26:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1e80363f334f6610de1ed12b0f5c7bb4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_thl_app_0007_seal_registration_request_mock0007" name="x_thl_app_0007_seal_registration_request_mock0007" sys_domain="global" view="Default view">9680363f334f6610de1ed12b0f5c7bae</sys_ui_form>
+            <sys_ui_section caption="問い合わせ回答" display_value="問い合わせ回答" name="x_thl_app_0007_seal_registration_request_mock0007" sys_domain="global" view="Default view">9a80363f334f6610de1ed12b0f5c7bb2</sys_ui_section>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:26:51</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_thl_app_0007_seal_registration_request_mock0007</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:26:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9680363f334f6610de1ed12b0f5c7bae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_thl_app_0007_seal_registration_request_mock0007</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+            <sys_update_name>sys_ui_form_sections_9680363f334f6610de1ed12b0f5c7bae</sys_update_name>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:26:51</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

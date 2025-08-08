@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>Seal Registration Request Mock0007</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Seal Registration Request Mock0007</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">ad9d442bdb232110366e044cd396197d</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 04:26:50</sys_created_on>
+        <sys_id>b5803e3f334f6610de1ed12b0f5c7b16</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Seal Registration Request Mock0007</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_update_name>sys_wizard_answer_b5803e3f334f6610de1ed12b0f5c7b16</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 04:26:50</sys_updated_on>
+        <table/>
+        <target_url>x_thl_app_0007_seal_registration_request_mock0007.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

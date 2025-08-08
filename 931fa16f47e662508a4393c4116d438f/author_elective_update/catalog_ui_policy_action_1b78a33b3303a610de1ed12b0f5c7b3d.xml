@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="DELETE">
+        <catalog_item display_value="印鑑証明申請フォーム">e8f3c3fb338f6610de1ed12b0f5c7b37</catalog_item>
+        <catalog_variable>IO:ef0407fb338f6610de1ed12b0f5c7bc1</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 08:31:19</sys_created_on>
+        <sys_id>1b78a33b3303a610de1ed12b0f5c7b3d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>company_code</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_1b78a33b3303a610de1ed12b0f5c7b3d</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 08:31:19</sys_updated_on>
+        <table/>
+        <ui_policy display_value="印鑑証明申請フォーム UI policy">b3682ff73303a610de1ed12b0f5c7bd3</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>company_code</variable>
+        <variable_set/>
+        <visible>ignore</visible>
+    </catalog_ui_policy_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0007">931fa16f47e662508a4393c4116d438f</application>
+        <file_path/>
+        <instance_id>63cdb99033326e147c42c7bb9d5c7bc9</instance_id>
+        <instance_name>persoldev5</instance_name>
+        <name>catalog_ui_policy_action_1b78a33b3303a610de1ed12b0f5c7b3d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action"><catalog_ui_policy_action action="INSERT_OR_UPDATE"><catalog_item display_value="印鑑証明申請フォーム">e8f3c3fb338f6610de1ed12b0f5c7b37</catalog_item><catalog_variable>IO:ef0407fb338f6610de1ed12b0f5c7bc1</catalog_variable><cleared>false</cleared><disabled>true</disabled><field/><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><order>100</order><sys_class_name>catalog_ui_policy_action</sys_class_name><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-08-06 08:31:19</sys_created_on><sys_id>1b78a33b3303a610de1ed12b0f5c7b3d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>company_code</sys_name><sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package><sys_policy/><sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope><sys_update_name>catalog_ui_policy_action_1b78a33b3303a610de1ed12b0f5c7b3d</sys_update_name><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-08-06 08:31:19</sys_updated_on><table/><ui_policy display_value="印鑑証明申請フォーム UI policy">b3682ff73303a610de1ed12b0f5c7bd3</ui_policy><value/><value_action>ignore</value_action><variable>company_code</variable><variable_set/><visible>ignore</visible></catalog_ui_policy_action></record_update>]]></payload>
+        <payload_hash>-389627444</payload_hash>
+        <record_name>company_code</record_name>
+        <reverted_from/>
+        <source>1f1fa16f47e662508a4393c4116d4390</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 08:31:19</sys_created_on>
+        <sys_id>1378a33b3303a610de1ed12b0f5c7b42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1987e819b5a0000001</sys_recorded_at>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 08:31:19</sys_updated_on>
+        <type>Catalog UI Policy Action</type>
+        <update_guid>d778a33bdb03a61004aa806a73109241</update_guid>
+        <update_guid_history>d778a33bdb03a61004aa806a73109241:-389627444</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="company_code">e698a33b3303a610de1ed12b0f5c7b73</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 08:31:49</sys_created_on>
+        <sys_db_object display_value="" name="catalog_ui_policy_action">catalog_ui_policy_action</sys_db_object>
+        <sys_id>10f247b23a8d47e69f38d66325dde4a4</sys_id>
+        <sys_metadata>1b78a33b3303a610de1ed12b0f5c7b3d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>company_code</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_scope_delete display_value="">28cce36d745c438c88e4e57734f54501</sys_scope_delete>
+        <sys_update_name>catalog_ui_policy_action_1b78a33b3303a610de1ed12b0f5c7b3d</sys_update_name>
+        <sys_update_version display_value="catalog_ui_policy_action_1b78a33b3303a610de1ed12b0f5c7b3d">1378a33b3303a610de1ed12b0f5c7b42</sys_update_version>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 08:31:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="印鑑証明申請フォーム">e8f3c3fb338f6610de1ed12b0f5c7b37</catalog_item>
+        <catalog_variable>IO:145627b73303a610de1ed12b0f5c7be6</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-07 02:01:50</sys_created_on>
+        <sys_id>77e8178433dba610de1ed12b0f5c7bda</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>application_company_2_other_g_company</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_77e8178433dba610de1ed12b0f5c7bda</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-07 07:57:12</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Make 'application_company_2_other_g_company' hidden depending on 'applicant_company_2' &amp; 'applicant_company_2'">8fc85f4433dba610de1ed12b0f5c7b59</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>application_company_2_other_g_company</variable>
+        <variable_set/>
+        <visible>false</visible>
+    </catalog_ui_policy_action>
+</record_update>

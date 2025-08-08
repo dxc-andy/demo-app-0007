@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list action="DELETE" parent="" relationship="" sys_domain="global" table="x_thl_app_0007_tr_variables_demo0006" version="2" view="">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_thl_app_0007_tr_variables_demo0006" element="NULL" name="x_thl_app_0007_tr_variables_demo0006" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">0dc5c79d477662108a4393c4116d435d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-07-17 01:19:08</sys_created_on>
+            <sys_id>85c5c79d477662108a4393c4116d435e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-07-17 01:19:08</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>phd_task</element>
+            <list_id display_value="x_thl_app_0007_tr_variables_demo0006" element="NULL" name="x_thl_app_0007_tr_variables_demo0006" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">0dc5c79d477662108a4393c4116d435d</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-07-17 01:19:08</sys_created_on>
+            <sys_id>01c547dd477662108a4393c4116d4312</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-07-17 01:19:08</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_thl_app_0007_tr_variables_demo0006</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+            <sys_created_on>2025-07-17 01:19:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0dc5c79d477662108a4393c4116d435d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_thl_app_0007_tr_variables_demo0006</sys_name>
+            <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+            <sys_update_name>sys_ui_list_x_thl_app_0007_tr_variables_demo0006_null</sys_update_name>
+            <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-07-17 01:19:08</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0007">931fa16f47e662508a4393c4116d438f</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sys_ui_list_x_thl_app_0007_tr_variables_demo0006_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="x_thl_app_0007_tr_variables_demo0006" version="2" view=""><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>number</element><list_id display_value="x_thl_app_0007_tr_variables_demo0006" element="NULL" name="x_thl_app_0007_tr_variables_demo0006" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">0dc5c79d477662108a4393c4116d435d</list_id><max_value>false</max_value><min_value>false</min_value><position>0</position><sum>false</sum><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-07-17 01:19:08</sys_created_on><sys_id>85c5c79d477662108a4393c4116d435e</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 01:19:08</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>phd_task</element><list_id display_value="x_thl_app_0007_tr_variables_demo0006" element="NULL" name="x_thl_app_0007_tr_variables_demo0006" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">0dc5c79d477662108a4393c4116d435d</list_id><max_value>false</max_value><min_value>false</min_value><position>1</position><sum>false</sum><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-07-17 01:19:08</sys_created_on><sys_id>01c547dd477662108a4393c4116d4312</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 01:19:08</sys_updated_on></sys_ui_list_element><sys_ui_list action="INSERT_OR_UPDATE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>x_thl_app_0007_tr_variables_demo0006</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-07-17 01:19:08</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>0dc5c79d477662108a4393c4116d435d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_thl_app_0007_tr_variables_demo0006</sys_name><sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package><sys_policy/><sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope><sys_update_name>sys_ui_list_x_thl_app_0007_tr_variables_demo0006_null</sys_update_name><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 01:19:08</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+        <payload_hash>-2110529025</payload_hash>
+        <record_name>問い合わせ申請0007Variables</record_name>
+        <reverted_from/>
+        <source>1f1fa16f47e662508a4393c4116d4390</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 01:19:08</sys_created_on>
+        <sys_id>cdc547dd477662108a4393c4116d4312</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19815f6bb570000001</sys_recorded_at>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 01:19:08</sys_updated_on>
+        <type>List Layout</type>
+        <update_guid>8dc547ddf0766210edee95bda76b5212</update_guid>
+        <update_guid_history>8dc547ddf0766210edee95bda76b5212:-2110529025</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 01:25:18</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_list">sys_ui_list</sys_db_object>
+        <sys_id>b26c44f484b9447281202e09bf03e084</sys_id>
+        <sys_metadata>0dc5c79d477662108a4393c4116d435d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0007_tr_variables_demo0006</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_parent display_value="">70c5c3dd477662108a4393c4116d43f3</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_scope_delete display_value="">28cce36d745c438c88e4e57734f54501</sys_scope_delete>
+        <sys_update_name>sys_ui_list_x_thl_app_0007_tr_variables_demo0006_null</sys_update_name>
+        <sys_update_version display_value="sys_ui_list_x_thl_app_0007_tr_variables_demo0006_null">cdc547dd477662108a4393c4116d4312</sys_update_version>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 01:25:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

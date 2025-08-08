@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_thl_app_0007_tr_variables_demo0006</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 01:19:10</sys_created_on>
+        <sys_id>25c547dd477662108a4393c4116d4363</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0007_tr_variables_demo0006</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_update_name>sys_security_acl_25c547dd477662108a4393c4116d4363</sys_update_name>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 01:19:10</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0007">931fa16f47e662508a4393c4116d438f</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sys_security_acl_25c547dd477662108a4393c4116d4363</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Local</local_or_existing><name>x_thl_app_0007_tr_variables_demo0006</name><operation display_value="read">read</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>tsukino.miyao@grcore.com</sys_created_by><sys_created_on>2025-07-17 01:19:10</sys_created_on><sys_id>25c547dd477662108a4393c4116d4363</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_thl_app_0007_tr_variables_demo0006</sys_name><sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package><sys_policy/><sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope><sys_update_name>sys_security_acl_25c547dd477662108a4393c4116d4363</sys_update_name><sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 01:19:10</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>-740958318</payload_hash>
+        <record_name>x_thl_app_0007_tr_variables_demo0006</record_name>
+        <reverted_from/>
+        <source>1f1fa16f47e662508a4393c4116d4390</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 01:19:10</sys_created_on>
+        <sys_id>61c547dd477662108a4393c4116d4366</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19815f6c30b0000001</sys_recorded_at>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 01:19:10</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>e9c547ddf87662107340c78613e07a65</update_guid>
+        <update_guid_history>e9c547ddf87662107340c78613e07a65:-740958318</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>tsukino.miyao@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 01:25:17</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>3a21a6514a694a64bdbe4bd48720bba4</sys_id>
+        <sys_metadata>25c547dd477662108a4393c4116d4363</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0007_tr_variables_demo0006</sys_name>
+        <sys_package display_value="app 0007" source="x_thl_app_0007">931fa16f47e662508a4393c4116d438f</sys_package>
+        <sys_parent display_value="">bcc507dd477662108a4393c4116d43ee</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0007">931fa16f47e662508a4393c4116d438f</sys_scope>
+        <sys_scope_delete display_value="">28cce36d745c438c88e4e57734f54501</sys_scope_delete>
+        <sys_update_name>sys_security_acl_25c547dd477662108a4393c4116d4363</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_25c547dd477662108a4393c4116d4363">61c547dd477662108a4393c4116d4366</sys_update_version>
+        <sys_updated_by>tsukino.miyao@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 01:25:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
